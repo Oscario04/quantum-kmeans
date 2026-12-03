@@ -1,0 +1,28 @@
+{
+    "familias": [
+        "gaussianos",
+        "lunas",
+        "espirales",
+        "outliers"
+    ],
+    "dimensiones": [
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "shots": [
+        256,
+        1024,
+        4096
+    ],
+    "repeticiones": 25,
+    "niveles": [
+        "facil",
+        "medio",
+        "dificil"
+    ],
+    "n_samples": 120,
+    "max_iter_quantum": 3
+}
